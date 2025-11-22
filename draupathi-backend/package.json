@@ -1,0 +1,42 @@
+{
+  "name": "draupathi-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "setup": "node scripts/setup.js",
+    "setup-admin": "node scripts/setupAdmin.js",
+    "test-admin": "node scripts/testAdminLogin.js",
+    "debug-admin": "node scripts/debugAdmin.js",
+    "seed-admin": "node scripts/createDefaultAdmin.js",
+    "test": "echo \"Running backend tests...\" && node -c src/server.js && echo \"Backend syntax check passed\"",
+    "test:unit": "echo \"Add your unit tests here\"",
+    "test:integration": "echo \"Add your integration tests here\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.8.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.1.0",
+    "express-validator": "^7.3.0",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.2",
+    "multer": "^2.0.2",
+    "multer-storage-cloudinary": "^4.0.0",
+    "sharp": "^0.34.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
